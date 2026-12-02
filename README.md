@@ -1,17 +1,18 @@
 <div align="center">
-  <img align="center" height="150" src="https://cdn.pixabay.com/photo/2022/08/23/23/27/tinker-bell-7406639_1280.png" alt="Tinker Bell" />
+  <img align="center" height="150" src="https://cdn.pixabay.com/photo/2022/08/23/23/27/tinker-bell-7406639_1280.png" />
 </div>
 
 <div align="center">
+
   <b>Programadora</b>
   <samp>
-    <br>
-    OIIII! Eu sou a <b>Emily Dimas</b>
+      <br>
+     OIIII! Eu sou a <b>Emily Dimas</b>
   </samp>
 </div>
 
 <div align="center" width="100%">
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=f4cd7c&width=900&size=22&center=true&lines=Tenho+20+anos;T%C3%A9cnica+em+Inform%C3%A1tica;Atualmente+cursando+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Seja+bem-vindo(a)!" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=f4cd7c&width=900&size=22&center=true&lines=Tenho+20+anos;Formada+em+t%C3%A9cnico+de+inform%C3%A1tica;Estou+atualmente+cursando+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Seja+bem-vindo(a)!" alt="Typing SVG"/>
 </div>
 
 <br>
