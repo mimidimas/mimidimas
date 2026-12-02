@@ -26,7 +26,7 @@
 <img height="180" align="center" alt="Top Language" src="https://github-readme-stats.shion.dev/api/top-langs/?username=mimidimas&layout=compact&font=Iosevka&langs_count=16&theme=radical&hide=jupyter%20notebook&cache_bust=3"/>
   <br>
   <br>
-  <img align="center" alt="Top Language" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mimidimas&theme=radical"/>
+  <img align="center" alt="Top Language" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mimidimas&theme=radical&hide=html"/>
 </div>
 
 <div align="center" style="display: inline_block"><br>
